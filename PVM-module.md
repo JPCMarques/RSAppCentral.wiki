@@ -1,3 +1,5 @@
+
+***
 From this point onward, a ***DataContainer*** represents JSON or String arrays, or any other alternative added later on.
 
 Any library object that can, or should, be serialized will provide DataContainer representations, as well as methods to serialize/deserialize them.
@@ -6,15 +8,20 @@ This module includes the following
 
 #**Item functions**
 
-`DropTable getDropTable(String monsterName)`
-
+```java
+DropTable getDropTable(String monsterName)
+```
 Returns the drop table from the provided monster (library object). 
 
-`Monster getMonsterData(String monsterName)`
+```java
+Monster getMonsterData(String monsterName)
+```
 
 Returns the monster library object for the monster name provided, which includes information on experience gains, drop tables, charm drop tables, and slayer master (if applicable).
 
-`float calculateAverageKillValue(DropTable dropTable)`
+```java
+float calculateAverageKillValue(DropTable dropTable)
+```
 
 Given a drop table, calculates the average kill value. Unspecified rates assume the following drop rates:
 * Common: 1/10
@@ -24,7 +31,9 @@ Given a drop table, calculates the average kill value. Unspecified rates assume 
 
 The calculation uses ***expected*** drop rates, which means it uses the drop rates directly, which are valid after a large enough number of kills. For the ***chance*** of obtaining a specific item(s) refer to the functions below:
 
-`float calculateBinomialRate(String itemName, String monsterName)`
-`float[] calculateBinomialRates(String itemName)`
+```java
+float calculateBinomialRate(String itemName, String monsterName) 
+float[] calculateBinomialRates(String itemName)
+```
 
 Calculates the chance of obtaining a specific item from a specific monster, or from all monsters.
