@@ -8,7 +8,7 @@ It will include the following modules:
 * **[Grand Exchange](GE module)**
 * **[Common](Common module)**
 
-The **[PVM](PVM module)** module will provide operations that will build commonly used data structures (JSON strings, String arrays, etc) for data related to **[PVM](PVM module)**: [item and charm](Item) drops, [monster](Monster) data and [droptable](DropTable), [slayer master](SlayerMaster) [assignments](Assignment), and so on.
+The **[PVM](PVM module)** module will provide operations that will build commonly used data structures (JSON strings, String arrays, etc) for data related to **[PVM](PVM module)**: [item and charm](Item) drops, [monster](Monster) data and [droptable](DropTable), [slayer master](SlayerMaster) [assignments](SlayerAssignment), and so on.
 
 **[Skilling](Skilling module)** module will include operations that ease calculation of skill costs and rates, by providing the above mentioned data structures.
 
