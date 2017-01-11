@@ -8,4 +8,4 @@ This module includes the following library objects:
 * [SlayerCat](SlayerCat)
 * [SlayerAssignment](SlayerAssignment)
 
-It also includes, or relies on, objects from the [common](common) module
+It also includes, or relies on, objects from the [common](Common module) module
