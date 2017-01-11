@@ -21,3 +21,10 @@ Given a drop table, calculates the average kill value. Unspecified rates assume 
 * Uncommon: 1/100
 * Rare: 1/1000
 * Very Rare: 1/10000 
+
+The calculation uses ***expected*** drop rates, which means it uses the drop rates directly, which are valid after a large enough number of kills. For the ***chance*** of obtaining a specific item(s) refer to the functions below:
+
+`float calculateBinomialRate(String itemName, String monsterName)`
+`float[] calculateBinomialRates(String itemName)`
+
+Calculates the chance of obtaining a specific item from a specific monster, or from all monsters.
