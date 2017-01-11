@@ -7,7 +7,7 @@ General Item class. [Charms](Charm) are a more specialized class of Item.
 ```java
 Map<String, Item> knownItems;
 ```
-Collection of known itemIds, used for instancing and direct Item fetch through Id. 
+Collection of known `Item`s, used for instancing and direct `Item` fetch through `itemId`. 
 
 ##Static methods
 
