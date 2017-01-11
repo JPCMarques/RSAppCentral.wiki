@@ -24,7 +24,7 @@ String computeId(String name);
 `computeId(String)` calculates the `itemId` that an instanced `Item` would have for the supplied `name`.
 
 ###Usages
-**Note** Assumes `Item` is a static import for simplicity. Depending on your import policy, you may need to add `Item.` before the method to make it work.
+**NOTE:** Assumes `Item` is a static import for simplicity. Depending on your import policy, you may need to add `Item.` before the method to make it work.
 
 Checking if an `Item` exists:
 ```java
