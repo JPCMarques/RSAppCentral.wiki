@@ -28,7 +28,8 @@ String computeId(String name);
 Checking if an `Item` exists:
 ```java
 String itemName = "Feather";
-boolean itemExists = fromId(computeId(itemName)) != null; //This could also be used to directly fetch the Item if it exists
+//This could also be used to directly fetch the Item if it exists
+boolean itemExists = fromId(computeId(itemName)) != null; 
 ```
 
 Creating a new Item:
