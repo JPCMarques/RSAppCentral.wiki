@@ -15,3 +15,5 @@ The **[PVM](PVM module)** module will provide operations that will build commonl
 **[Grand Exchange](GE module)** will provide price management and outlier control.
 
 Currently, the development is focused on the **[PVM](PVM-module)** module, and will move on to **[Skilling](Skilling module)** afterwards.
+
+**Warning:** Usage examples assume that the exemplified class is statically imported.
