@@ -54,4 +54,4 @@ List<Monster> droppingMonsters;
 + `value`:g|s<sup>1</sup>
 + `droppingMonsters`:g|n|a+r
 
-<sup>1</sup>: its setter is in the form of the 'updateValue', which updates the item value with latest data from the wiki.
+<sup>1</sup>: its setter is in the form of the `updateValue`, which updates the item value with latest data from the wiki.
