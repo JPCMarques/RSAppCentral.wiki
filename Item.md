@@ -10,7 +10,7 @@ Collection of known `Item`s, used for instancing and direct `Item` fetch through
 
 ###Attribute access
 
-+ `knownItems> getter`
++ `knownItems`: getter
 
 ##Static methods
 
@@ -49,9 +49,9 @@ int value;
 List<Monster> droppingMonsters;
 ```
 ###Attribute access
-+ `name> getter`
-+ `itemId> getter`
-+ `value> getter and setter`<sup>1</sup>
-+ `droppingMonsters> getter; can be null`
++ `name`: getter
++ `itemId`: getter
++ `value`: getter and setter<sup>1</sup>
++ `droppingMonsters`: getter; nullable
 
 <sup>1</sup>: its setter is in the form of `updateValue()`, which updates the item value with latest data from the wiki.
