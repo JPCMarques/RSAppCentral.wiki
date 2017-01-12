@@ -8,7 +8,7 @@ Map<String, Item> knownItems;
 ```
 Collection of known `Item`s, used for instancing and direct `Item` fetch through `itemId`. 
 
-###[Attribute access](Attribute access)
+###Attribute access
 
 + `knownItems> getter`
 
@@ -48,10 +48,10 @@ int value;
 
 List<Monster> droppingMonsters;
 ```
-###[Attribute access](Attribute access)
+###Attribute access
 + `name> getter`
 + `itemId> getter`
 + `value> getter and setter`<sup>1</sup>
 + `droppingMonsters> getter; can be null`
 
-<sup>1</sup>: its setter is in the form of the `updateValue()`, which updates the item value with latest data from the wiki.
+<sup>1</sup>: its setter is in the form of `updateValue()`, which updates the item value with latest data from the wiki.
