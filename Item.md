@@ -1,4 +1,4 @@
-General Item class. [Charms](Charm) are a more specialized class of Item.
+General Item class. [Charms](Charm) are a specialization of Item.
 
 ##Static attributes
 ```java
