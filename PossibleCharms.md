@@ -4,3 +4,5 @@ enum PossibleCharms{
     ELDER_CHARM, ABYSSAL_CHARM, OBSIDIAN_CHARM, TALON_BEAST_CHARM; 
 }
 ```
+
+String representation used as `itemId` for [charm](charm).
