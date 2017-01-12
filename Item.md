@@ -3,11 +3,14 @@
 General Item class. [Charms](Charm) are a more specialized class of Item.
 
 ##Static attributes
-
 ```java
 Map<String, Item> knownItems;
 ```
 Collection of known `Item`s, used for instancing and direct `Item` fetch through `itemId`. 
+
+###[Attribute access](Attribute access)
+
++ `knownItems`:g|n
 
 ##Static methods
 
@@ -41,7 +44,14 @@ Item feather = newInstance("Feather");
 ```java
 String name;
 String itemId;
-int value;
+int value; 
 
 List<Monster> droppingMonsters;
 ```
+###[Attribute access](Attribute access)
++ `name`:g
++ `itemId`:g
++ `value`:g|s<sup>1</sup>
++ `droppingMonsters`:g|n|a+r
+
+<sup>1</sup>: its setter is in the form of the 'updateValue', which updates the item value with latest data from the wiki.
