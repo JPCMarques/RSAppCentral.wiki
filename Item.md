@@ -1,5 +1,3 @@
-#Item 
-
 General Item class. [Charms](Charm) are a more specialized class of Item.
 
 ##Static attributes
