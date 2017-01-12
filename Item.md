@@ -51,7 +51,7 @@ List<Monster> droppingMonsters;
 ###[Attribute access](Attribute access)
 + `name> getter`
 + `itemId> getter`
-+ `value> getter and setter'<sup>1</sup>
++ `value> getter and setter`<sup>1</sup>
 + `droppingMonsters> getter; can be null`
 
 <sup>1</sup>: its setter is in the form of the `updateValue()`, which updates the item value with latest data from the wiki.
