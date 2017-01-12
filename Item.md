@@ -50,6 +50,6 @@ List<Monster> droppingMonsters;
 + `name`: getter
 + `itemId`: getter
 + `value`: getter and setter<sup>1</sup>
-+ `droppingMonsters`: getter; nullable
++ `droppingMonsters`: `addMonster(Monster)`; nullable
 
 <sup>1</sup>: its setter is in the form of `updateValue()`, which updates the item value with latest data from the wiki.
