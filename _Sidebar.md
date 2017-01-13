@@ -2,8 +2,8 @@
 ###[Common Module](Common module)
 * [Item](Item)
 * [Charm](Charm)
-  * [PossibleCharms](PossibleCharms)
-* [Identifier](Identifier)
+  * [Possible Charms](PossibleCharms)
+* [Instance Manager](InstanceManager)
 
 ###[PVM Module](PVM module)
 ###[Skilling Module](Skilling module)
