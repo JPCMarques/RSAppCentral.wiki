@@ -12,7 +12,7 @@ FactoryConstructor<ManagedClass> factoryConstructor;
 
 ###Attribute Access
 * `knownInstances`: lazy getter
-* `factoryConstructor`: not accessible
+* `factoryConstructor`: getter and setter
  
 ##Constructor
 ```java
