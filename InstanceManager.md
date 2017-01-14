@@ -52,3 +52,4 @@ FactoryConstructor<Item> itemConstructor = new FactoryConstructor<Item>{
 InstanceManager manager = new InstanceManager(itemConstructor);
 item = manager.newInstance("Some item name");
 ```
+
