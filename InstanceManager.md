@@ -24,9 +24,12 @@ InstanceManager(FactoryConstructor factoryConstructor){
 ##Methods
 ````java
 ManagedClass newInstance(Object... args){
-    String id = factoryConstrutor.computeId(args);
+    String id = factoryConstructor.computeId(args);
     ManagedClass instance = knownInstances.get(id);
-    if(instance == null) instance = factoryConstructor.construct(args);
+    if(instance == null){
+        instance = factoryConstructor.construct(args);
+        knownInstances.put(id, instance);
+    }
     return instance;
 } 
 ```
